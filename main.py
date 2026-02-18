@@ -24,4 +24,4 @@ def redirect_to_main():
 # Flask 애플리케이션 실행
 if __name__ == '__main__':
     # 외부 접근을 위해 0.0.0.0으로 바인딩
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    app.run(host='0.0.0.0', port=5000, debug=True) 
