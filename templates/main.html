@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{title}}</title>
+    <style>
+        /* 기본 스타일 */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background: #ffffff;
+            padding: 1rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+        /* 세로 배치 레이아웃 */
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            padding: 1rem;
+        }
+        .card {
+            background: #ffffff;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            text-align: center; /* 글자 가운데 정렬 */
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            display: block;
+            text-align: center; /* 메뉴 글자 가운데 정렬 */
+        }
+        /* 다크 모드 지원 */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #121212;
+                color: #e0e0e0;
+            }
+            header {
+                background: #1f1f1f;
+                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+            }
+            .card {
+                background: #1f1f1f;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+                text-align: center;
+            }
+            .card a {
+                color: #e0e0e0;
+                text-align: center;
+            }
+        }
+        /* 모바일 대응 */
+        @media (max-width: 600px) {
+            .container {
+                padding-left: 15%;
+                padding-right: 15%;
+            }
+            .card {
+                font-size: 1rem;
+            }
+        }
+        /* PC 좌우 공백 */
+        @media (min-width: 601px) {
+            .container {
+                padding-left: 25%;
+                padding-right: 25%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Web Applications Dashboard</h1>
+    </header>
+    <div class="container">
+        <div class="card"><a href="#">Application 1</a></div>
+        <div class="card"><a href="#">Application 2</a></div>
+        <div class="card"><a href="#">Application 3</a></div>
+        <!-- 여기에 더 많은 앱 항목을 추가하세요 -->
+    </div>
+</body>
+</html>
